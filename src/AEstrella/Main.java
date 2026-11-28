@@ -61,7 +61,7 @@ public class Main {
                 if (mapa[nuevaFila][nuevaCol] == 1) {
                     continue;
                 }
-
+                // Casilla auxiliar (auxiliar por nueva fila y columna) que compruebo si ya he pasado antes
                 Nodo vecino = nodos[nuevaFila][nuevaCol];
                 if (listaCerrada.contains(vecino)) {
                     continue;
